@@ -1,0 +1,15 @@
+# Ignore downloaded and compiled executables
+DeepFilterGUI.exe
+*-x86_64-pc-windows-msvc.exe
+# PyInstaller build folders
+build/
+dist/
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+# Misc
+*.log
+*.spec
